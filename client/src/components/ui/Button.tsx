@@ -10,11 +10,11 @@ interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
 export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
   ({ className, variant = 'primary', size = 'md', isLoading, children, disabled, ...props }, ref) => {
     const variants = {
-      primary: 'bg-brand-gradient text-white shadow-md shadow-primary-600/20 hover:brightness-110 focus:ring-primary-500',
-      secondary: 'bg-white/80 text-slate-900 hover:bg-white focus:ring-slate-400 dark:bg-slate-800/80 dark:text-slate-100 dark:hover:bg-slate-800',
-      danger: 'bg-gradient-to-r from-rose-600 to-red-600 text-white hover:brightness-110 focus:ring-red-500',
-      ghost: 'bg-transparent hover:bg-white/50 dark:hover:bg-white/10',
-      outline: 'border border-primary-200/80 bg-white/50 hover:bg-brand-gradient-soft dark:border-primary-800/60 dark:bg-slate-950/30 dark:hover:bg-white/10',
+      primary: 'bg-primary-600 text-white shadow-sm hover:bg-primary-700 focus:ring-primary-500',
+      secondary: 'bg-white text-slate-900 border border-slate-200 hover:bg-slate-50 focus:ring-slate-400 dark:bg-slate-800 dark:text-slate-100 dark:border-slate-700 dark:hover:bg-slate-700',
+      danger: 'bg-rose-600 text-white hover:bg-rose-700 focus:ring-red-500',
+      ghost: 'bg-transparent hover:bg-slate-100 dark:hover:bg-white/10',
+      outline: 'border border-primary-200 bg-white hover:bg-primary-50 dark:border-primary-800 dark:bg-slate-950 dark:hover:bg-primary-900/20',
     };
 
     const sizes = {

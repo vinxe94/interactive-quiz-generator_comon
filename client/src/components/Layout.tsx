@@ -30,12 +30,12 @@ export const Layout: React.FC = () => {
       ];
 
   return (
-    <div className="min-h-screen flex flex-col md:flex-row bg-app-gradient dark:bg-app-gradient-dark">
+    <div className="min-h-screen flex flex-col md:flex-row bg-app-bg dark:bg-app-bg-dark">
       {/* Sidebar */}
-      <aside className="w-full md:w-64 bg-white/75 dark:bg-slate-950/75 border-r border-white/70 dark:border-white/10 backdrop-blur-xl flex flex-col">
-        <div className="p-6 border-b border-primary-100/70 dark:border-white/10">
-          <Link to="/" className="text-xl font-bold gradient-text flex items-center gap-2">
-            <span className="bg-brand-gradient text-white p-1 rounded-md shadow-sm">QG</span>
+      <aside className="w-full md:w-64 bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800 flex flex-col">
+        <div className="p-6 border-b border-slate-100 dark:border-slate-800">
+          <Link to="/" className="text-xl font-bold text-primary-700 dark:text-primary-400 flex items-center gap-2">
+            <span className="bg-primary-600 text-white p-1 rounded-md shadow-sm">QG</span>
             QuizGen
           </Link>
         </div>
@@ -47,8 +47,8 @@ export const Layout: React.FC = () => {
               to={item.path}
               className={`flex items-center gap-3 px-3 py-2 rounded-md transition-colors ${
                 location.pathname === item.path
-                  ? 'bg-brand-gradient text-white shadow-sm shadow-primary-700/20'
-                  : 'text-slate-600 hover:bg-white/60 dark:text-slate-400 dark:hover:bg-white/10'
+                  ? 'bg-primary-600 text-white shadow-sm'
+                  : 'text-slate-600 hover:bg-slate-50 dark:text-slate-400 dark:hover:bg-slate-800'
               }`}
             >
               <item.icon size={20} />
@@ -57,9 +57,9 @@ export const Layout: React.FC = () => {
           ))}
         </nav>
 
-        <div className="p-4 border-t border-primary-100/70 dark:border-white/10 space-y-2">
+        <div className="p-4 border-t border-slate-100 dark:border-slate-800 space-y-2">
           <div className="flex items-center gap-3 px-3 py-2">
-            <div className="w-8 h-8 rounded-full bg-brand-gradient text-white flex items-center justify-center font-bold">
+            <div className="w-8 h-8 rounded-full bg-primary-100 text-primary-700 dark:bg-primary-900 dark:text-primary-300 flex items-center justify-center font-bold">
               {user?.name.charAt(0)}
             </div>
             <div className="flex-1 min-w-0">

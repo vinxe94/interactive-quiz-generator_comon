@@ -24,7 +24,7 @@ export const Dashboard: React.FC = () => {
     <div className="space-y-6">
       <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
         <div>
-          <p className="text-sm font-medium gradient-text">Programming Languages</p>
+          <p className="text-sm font-medium text-primary-600 dark:text-primary-400">Programming Languages</p>
           <h1 className="text-3xl font-bold tracking-normal text-slate-950 dark:text-white">
             {isAdmin ? 'Instructor Workspace' : 'Available Quizzes'}
           </h1>
@@ -40,9 +40,9 @@ export const Dashboard: React.FC = () => {
       </div>
 
       <div className="grid gap-4 md:grid-cols-3">
-        <Card><CardContent className="flex items-center gap-3"><div className="rounded-lg bg-brand-gradient p-2 text-white"><BookOpen /></div><div><p className="text-2xl font-bold">{quizzes.length}</p><p className="text-sm text-slate-500">Quizzes</p></div></CardContent></Card>
-        <Card><CardContent className="flex items-center gap-3"><div className="rounded-lg bg-gradient-to-br from-emerald-400 to-cyan-500 p-2 text-white"><Code2 /></div><div><p className="text-2xl font-bold">5</p><p className="text-sm text-slate-500">Question types</p></div></CardContent></Card>
-        <Card><CardContent className="flex items-center gap-3"><div className="rounded-lg bg-gradient-to-br from-amber-400 to-rose-500 p-2 text-white"><Users /></div><div><p className="text-2xl font-bold">{isAdmin ? 'Admin' : 'Student'}</p><p className="text-sm text-slate-500">Current role</p></div></CardContent></Card>
+        <Card><CardContent className="flex items-center gap-3"><div className="rounded-lg bg-primary-600 p-2 text-white"><BookOpen /></div><div><p className="text-2xl font-bold">{quizzes.length}</p><p className="text-sm text-slate-500">Quizzes</p></div></CardContent></Card>
+        <Card><CardContent className="flex items-center gap-3"><div className="rounded-lg bg-teal-600 p-2 text-white"><Code2 /></div><div><p className="text-2xl font-bold">5</p><p className="text-sm text-slate-500">Question types</p></div></CardContent></Card>
+        <Card><CardContent className="flex items-center gap-3"><div className="rounded-lg bg-indigo-600 p-2 text-white"><Users /></div><div><p className="text-2xl font-bold">{isAdmin ? 'Admin' : 'Student'}</p><p className="text-sm text-slate-500">Current role</p></div></CardContent></Card>
       </div>
 
       {loading ? (
@@ -57,7 +57,7 @@ export const Dashboard: React.FC = () => {
                     <h2 className="text-xl font-semibold text-slate-950 dark:text-white">{quiz.title}</h2>
                     <p className="text-sm text-slate-500">{quiz.topic || quiz.course}</p>
                   </div>
-                  <span className="rounded-md bg-brand-gradient-soft px-2 py-1 text-xs font-medium text-primary-800 dark:text-primary-100">
+                  <span className="rounded-md bg-primary-50 px-2 py-1 text-xs font-medium text-primary-800 dark:bg-primary-900/30 dark:text-primary-100">
                     {quiz.difficulty}
                   </span>
                 </div>
