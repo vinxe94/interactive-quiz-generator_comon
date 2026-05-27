@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+@layer base {
+  body {
+    @apply bg-app-gradient text-slate-900 transition-colors duration-200;
+  }
+  
+  .dark body {
+    @apply bg-app-gradient-dark text-slate-50;
+  }
+}
+
+@layer utilities {
+  .gradient-text {
+    @apply bg-brand-gradient bg-clip-text text-transparent;
+  }
+
+  .gradient-border {
+    @apply border-transparent bg-gradient-to-br from-primary-300/60 via-blue-300/40 to-accent-500/50;
+  }
+}
